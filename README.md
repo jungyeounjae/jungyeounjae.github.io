@@ -5,7 +5,7 @@
 ## ローカル確認
 
 ```bash
-cd portfolio
+cd jungyeounjae.github.io
 python -m http.server 8080
 ```
 
@@ -13,8 +13,8 @@ python -m http.server 8080
 
 ## GitHub Pages デプロイ
 
-1. GitHub で **`jungyeounjae.github.io`** リポジトリを作成
-2. この `portfolio/` フォルダの中身をリポジトリ root に push
+1. GitHub で **`jungyeounjae.github.io`** リポジトリを作成（済み）
+2. このリポジトリ root に push（済み）
 
 ```
 jungyeounjae.github.io/
