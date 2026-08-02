@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="yeounjae — Server developer portfolio powered by GitHub API & GSAP"
+    />
+    <title>yeounjae | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="bg-glow bg-glow--1" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow--2" aria-hidden="true"></div>
+
+    <header class="header">
+      <a class="logo" href="#">jungyeounjae</a>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#repos">Repos</a>
+        <a href="https://github.com/jungyeounjae" target="_blank" rel="noreferrer"
+          >GitHub</a
+        >
+        <a href="https://qiita.com/jungyeounjae" target="_blank" rel="noreferrer"
+          >Qiita</a
+        >
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <p class="hero__eyebrow">Portfolio</p>
+        <h1 class="hero__title">
+          <span class="hero__line">Hello,</span>
+          <span class="hero__line hero__line--accent" id="hero-name">yeounjae</span>
+        </h1>
+        <p class="hero__bio" id="hero-bio">Loading profile…</p>
+        <div class="hero__meta" id="hero-meta"></div>
+        <a class="hero__cta" href="#repos">View repositories</a>
+      </section>
+
+      <section class="stats" id="about">
+        <div class="stats__grid">
+          <article class="stat-card">
+            <p class="stat-card__value" data-stat="repos">—</p>
+            <p class="stat-card__label">Public repos</p>
+          </article>
+          <article class="stat-card">
+            <p class="stat-card__value" data-stat="followers">—</p>
+            <p class="stat-card__label">Followers</p>
+          </article>
+          <article class="stat-card">
+            <p class="stat-card__value" data-stat="following">—</p>
+            <p class="stat-card__label">Following</p>
+          </article>
+          <article class="stat-card">
+            <p class="stat-card__value" data-stat="location">—</p>
+            <p class="stat-card__label">Location</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="repos" id="repos">
+        <div class="repos__header">
+          <h2 class="repos__title">Repositories</h2>
+          <p class="repos__subtitle">Fetched live from GitHub API</p>
+        </div>
+        <div class="repos__grid" id="repos-grid">
+          <div class="repo-skeleton"></div>
+          <div class="repo-skeleton"></div>
+          <div class="repo-skeleton"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>
+        Built with
+        <a href="https://github.com/greensock/gsap" target="_blank" rel="noreferrer"
+          >GSAP</a
+        >
+        ·
+        <a href="https://pages.github.com/" target="_blank" rel="noreferrer"
+          >GitHub Pages</a
+        >
+      </p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollTrigger.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
